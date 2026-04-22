@@ -1,0 +1,32 @@
+{
+  "name": "@mazhu/tsenum",
+  "version": "1.0.0",
+  "description": "Generate TypeScript enums and type definitions from JSON/CSV data",
+  "main": "src/index.js",
+  "bin": {
+    "tsenum": "src/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": [
+    "typescript",
+    "enum",
+    "generator",
+    "cli",
+    "json",
+    "csv",
+    "type",
+    "interface"
+  ],
+  "author": "Mike Wang <mazhu>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepdadou/tsenum.git"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
